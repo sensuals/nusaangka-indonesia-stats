@@ -1,0 +1,64 @@
+indicator,year,value,unit,source
+Population,2019,269.6,million people,BPS
+Population,2020,271.7,million people,BPS
+Population,2021,274.9,million people,BPS
+Population,2022,275.8,million people,BPS
+Population,2023,278.7,million people,BPS
+Population,2024,281.6,million people,BPS
+GDP,2019,1120,US$ billion,World Bank
+GDP,2020,1059,US$ billion,World Bank
+GDP,2021,1186,US$ billion,World Bank
+GDP,2022,1319,US$ billion,World Bank
+GDP,2023,1371,US$ billion,World Bank
+GDP,2024,1396,US$ billion,World Bank
+GDP per person,2019,4185,US$,World Bank
+GDP per person,2020,3911,US$,World Bank
+GDP per person,2021,4334,US$,World Bank
+GDP per person,2022,4784,US$,World Bank
+GDP per person,2023,4924,US$,World Bank
+GDP per person,2024,4925,US$,World Bank
+Real GDP growth,2019,5.02,percent,BPS
+Real GDP growth,2020,-2.07,percent,BPS
+Real GDP growth,2021,3.69,percent,BPS
+Real GDP growth,2022,5.31,percent,BPS
+Real GDP growth,2023,5.05,percent,BPS
+Real GDP growth,2024,5.03,percent,BPS
+Poverty rate,2019,9.22,percent,BPS September
+Poverty rate,2020,9.78,percent,BPS September
+Poverty rate,2021,9.71,percent,BPS September
+Poverty rate,2022,9.57,percent,BPS September
+Poverty rate,2023,9.36,percent,BPS September
+Poverty rate,2024,8.57,percent,BPS September
+Open unemployment,2019,5.28,percent,BPS August
+Open unemployment,2020,7.07,percent,BPS August
+Open unemployment,2021,6.49,percent,BPS August
+Open unemployment,2022,5.86,percent,BPS August
+Open unemployment,2023,5.32,percent,BPS August
+Open unemployment,2024,4.91,percent,BPS August
+Inflation CPI,2019,2.72,percent,BPS December
+Inflation CPI,2020,1.68,percent,BPS December
+Inflation CPI,2021,1.87,percent,BPS December
+Inflation CPI,2022,5.51,percent,BPS December
+Inflation CPI,2023,2.61,percent,BPS December
+Inflation CPI,2024,1.57,percent,BPS December
+Exports of goods,2019,167.5,US$ billion,BPS
+Exports of goods,2020,163.2,US$ billion,BPS
+Exports of goods,2021,231.6,US$ billion,BPS
+Exports of goods,2022,291.9,US$ billion,BPS
+Exports of goods,2023,258.8,US$ billion,BPS
+Exports of goods,2024,264.7,US$ billion,BPS
+Imports of goods,2019,171.3,US$ billion,BPS
+Imports of goods,2020,141.6,US$ billion,BPS
+Imports of goods,2021,196.2,US$ billion,BPS
+Imports of goods,2022,237.4,US$ billion,BPS
+Imports of goods,2023,221.9,US$ billion,BPS
+Imports of goods,2024,233.7,US$ billion,BPS
+Life expectancy,2024,71.3,years,UN World Population Prospects 2024
+Infant mortality,2024,15.2,per 1000 live births,UN IGME
+Under-five mortality,2024,17.7,per 1000 live births,UN IGME
+Fertility rate,2024,2.12,births per woman,UN World Population Prospects 2024
+Median age,2024,30.1,years,UN World Population Prospects 2024
+Urban population,2024,59.0,percent,UN
+Adult literacy,2023,95.5,percent,BPS
+Mean years of schooling,2023,8.7,years,UNDP
+Labour force,2024,149.4,million people,BPS
